@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --sh-canvas: #faf7f2;
+    --sh-surface: #ffffff;
+    --sh-surface-warm: #f5efe6;
+    --sh-border: #eadfce;
+    --sh-brown: #3d2412;
+    --sh-brown-deep: #2a180b;
+    --sh-gold: #f4b41a;
+    --sh-gold-hover: #e09f0a;
+    --sh-text: #2d1b0e;
+    --sh-muted: #786452;
+  }
+
+  html {
+    font-family: "Vazirmatn", Tahoma, Arial, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: "Vazirmatn", Tahoma, Arial, sans-serif;
+    background-color: var(--sh-canvas);
+    color: var(--sh-text);
+    overflow-x: hidden;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f5efe6;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d7c7b2;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b99e7e;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

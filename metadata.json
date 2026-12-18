@@ -1,0 +1,6 @@
+{
+  "name": "فروشگاه اینترنتی شهدانه | عسل طبیعی و ارگانیک",
+  "description": "فروشگاه اینترنتی تخصصی شهدانه — عرضه مستقیم عسل طبیعی، ارگانیک و فرآورده‌های زنبور عسل همراه با پنل مشتری و پنل جامع مدیریت.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
